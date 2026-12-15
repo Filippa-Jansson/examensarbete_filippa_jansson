@@ -221,3 +221,8 @@ __marimo__/
 
 #duckdb database
 dnd_database.duckdb
+
+#dbt
+dnd_dbt/target/
+dnd_dbt/logs/
+dnd_dbt/.user.yml

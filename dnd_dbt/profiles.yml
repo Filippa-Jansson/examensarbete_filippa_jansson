@@ -1,0 +1,7 @@
+dnd_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../dnd_database.duckdb
+      threads: 1

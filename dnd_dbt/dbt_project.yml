@@ -1,0 +1,13 @@
+name: dnd_dbt
+version: "1.0"
+profile: dnd_dbt
+model-paths: ["models"]
+
+models:
+  dnd_dbt:
+    staging:
+      +materialized: view
+      +schema: staging
+    marts:
+      +materialized: table
+      +schema: marts
