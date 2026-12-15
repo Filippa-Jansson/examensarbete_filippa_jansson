@@ -1,0 +1,16 @@
+select
+    name as weapon_name,
+    weapon_category,
+    weapon_range,
+    damage_type,
+    damage_dice,
+    num_dice,
+    die_size,
+    die_size_2h,
+    num_dice * (die_size + 1) /2.0 as avg_dice_damage,
+    (die_size_2h + 1) / 2.0 as avg_dice_damage_2h,
+    is_light,
+    is_heavy,
+    is_two_handed,
+    is_versatile,
+from {{ ref('stg_weapons')}}

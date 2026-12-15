@@ -35,7 +35,7 @@ select
     damage_dice,
     cast(split_part(damage_dice, 'd', 1) as integer) as num_dice,
     cast(split_part(damage_dice, 'd', 2) as integer) as die_size,
-    cast(split_part(damage_dice_2h, 'd', 2) as integer) as dice_size_2h,
+    cast(split_part(damage_dice_2h, 'd', 2) as integer) as die_size_2h,
     property_names,
     list_contains(property_names, 'Light') as is_light,
     list_contains(property_names, 'Heavy') as is_heavy,
