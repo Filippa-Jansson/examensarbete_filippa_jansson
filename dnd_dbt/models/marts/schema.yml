@@ -1,0 +1,42 @@
+version: 2
+
+models:
+  - name: dim_weapons
+    description: "One row per weapon, cleaned, with average dice damage"
+    columns:
+      - name: weapon_name
+        tests: [unique, not_null]
+      - name: num_dice
+        tests: [not_null]
+      - name: die_size
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [1, 4, 6, 8, 10, 12]
+      - name: weapon_range
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['Melee', 'Ranged']
+
+  - name: dim_class_levels
+    description: "One row per class and level"
+    columns:
+      - name: class_name
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['barbarian', 'cleric', 'fighter', 'ranger', 'wizard']
+      - name: attacks
+        tests:
+          - accepted_values:
+              arguments:
+                values: [1, 2, 3, 4]
+
+  - name: fct_expected_damage
+    description: "Expected damage per round for each weapon setup, class, level, armor class and rage"
+    columns:
+      - name: expected_damage_per_round
+        tests: [not_null]
