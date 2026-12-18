@@ -53,6 +53,7 @@ per_attack as (
 
 -- expected damage
 select
+    class_name || '-' || level as class_level_key,
     class_name,
     level,
     armor_class,

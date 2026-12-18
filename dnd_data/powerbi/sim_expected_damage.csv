@@ -1,0 +1,721 @@
+class_level_key,class_name,level,armor_class,is_raging,setup,weapon_name,sim_damage_per_round,sim_crits_per_round,n_rounds
+barbarian-1,barbarian,1,12,true,Versatile (two hands),Battleaxe,7.62519,0.0502,100000
+barbarian-1,barbarian,1,15,true,Versatile (two hands),Battleaxe,6.05401,0.05021,100000
+barbarian-1,barbarian,1,18,true,Versatile (two hands),Battleaxe,4.48197,0.05016,100000
+barbarian-1,barbarian,1,12,true,Versatile (two hands),Longsword,7.59954,0.04956,100000
+barbarian-1,barbarian,1,15,true,Versatile (two hands),Longsword,6.04164,0.0501,100000
+barbarian-1,barbarian,1,18,true,Versatile (two hands),Longsword,4.50811,0.05141,100000
+barbarian-1,barbarian,1,12,true,Versatile (two hands),Quarterstaff,6.86367,0.04909,100000
+barbarian-1,barbarian,1,15,true,Versatile (two hands),Quarterstaff,5.44524,0.04954,100000
+barbarian-1,barbarian,1,18,true,Versatile (two hands),Quarterstaff,4.04228,0.05001,100000
+barbarian-1,barbarian,1,12,true,Versatile (two hands),Spear,6.90835,0.05023,100000
+barbarian-1,barbarian,1,15,true,Versatile (two hands),Spear,5.44895,0.05083,100000
+barbarian-1,barbarian,1,18,true,Versatile (two hands),Spear,4.03813,0.04986,100000
+barbarian-1,barbarian,1,12,true,Versatile (two hands),Trident,6.87471,0.04991,100000
+barbarian-1,barbarian,1,15,true,Versatile (two hands),Trident,5.46299,0.05,100000
+barbarian-1,barbarian,1,18,true,Versatile (two hands),Trident,4.0338,0.05021,100000
+barbarian-1,barbarian,1,12,true,Versatile (two hands),Warhammer,7.62906,0.05057,100000
+barbarian-1,barbarian,1,15,true,Versatile (two hands),Warhammer,6.05139,0.04998,100000
+barbarian-1,barbarian,1,18,true,Versatile (two hands),Warhammer,4.45167,0.04966,100000
+barbarian-1,barbarian,1,12,true,Dual wield,Club,8.6401,0.09941,100000
+barbarian-1,barbarian,1,15,true,Dual wield,Club,6.83813,0.10064,100000
+barbarian-1,barbarian,1,18,true,Dual wield,Club,5.02771,0.10005,100000
+barbarian-1,barbarian,1,12,true,Dual wield,Dagger,8.62873,0.10052,100000
+barbarian-1,barbarian,1,15,true,Dual wield,Dagger,6.86342,0.10025,100000
+barbarian-1,barbarian,1,18,true,Dual wield,Dagger,5.0685,0.10005,100000
+barbarian-1,barbarian,1,12,true,Dual wield,Handaxe,10.14137,0.09932,100000
+barbarian-1,barbarian,1,15,true,Dual wield,Handaxe,8.03485,0.09977,100000
+barbarian-1,barbarian,1,18,true,Dual wield,Handaxe,5.9744,0.10246,100000
+barbarian-1,barbarian,1,12,true,Dual wield,Light hammer,8.62221,0.1012,100000
+barbarian-1,barbarian,1,15,true,Dual wield,Light hammer,6.83547,0.09999,100000
+barbarian-1,barbarian,1,18,true,Dual wield,Light hammer,5.04651,0.10017,100000
+barbarian-1,barbarian,1,12,true,Dual wield,Scimitar,10.12628,0.09964,100000
+barbarian-1,barbarian,1,15,true,Dual wield,Scimitar,8.03229,0.0999,100000
+barbarian-1,barbarian,1,18,true,Dual wield,Scimitar,5.95257,0.10073,100000
+barbarian-1,barbarian,1,12,true,Dual wield,Shortsword,10.15618,0.1002,100000
+barbarian-1,barbarian,1,15,true,Dual wield,Shortsword,8.04618,0.10014,100000
+barbarian-1,barbarian,1,18,true,Dual wield,Shortsword,5.94795,0.10049,100000
+barbarian-1,barbarian,1,12,true,Dual wield,Sickle,8.65635,0.09846,100000
+barbarian-1,barbarian,1,15,true,Dual wield,Sickle,6.86853,0.10055,100000
+barbarian-1,barbarian,1,18,true,Dual wield,Sickle,5.04403,0.09843,100000
+barbarian-1,barbarian,1,12,true,Two-handed,Glaive,7.62184,0.0491,100000
+barbarian-1,barbarian,1,15,true,Two-handed,Glaive,6.05312,0.04988,100000
+barbarian-1,barbarian,1,18,true,Two-handed,Glaive,4.48088,0.04971,100000
+barbarian-1,barbarian,1,12,true,Two-handed,Greataxe,8.36298,0.04867,100000
+barbarian-1,barbarian,1,15,true,Two-handed,Greataxe,6.66307,0.04984,100000
+barbarian-1,barbarian,1,18,true,Two-handed,Greataxe,4.9278,0.04915,100000
+barbarian-1,barbarian,1,12,true,Two-handed,Greatclub,6.8638,0.05038,100000
+barbarian-1,barbarian,1,15,true,Two-handed,Greatclub,5.44747,0.04949,100000
+barbarian-1,barbarian,1,18,true,Two-handed,Greatclub,4.00312,0.04928,100000
+barbarian-1,barbarian,1,12,true,Two-handed,Greatsword,8.78951,0.04996,100000
+barbarian-1,barbarian,1,15,true,Two-handed,Greatsword,6.93606,0.04995,100000
+barbarian-1,barbarian,1,18,true,Two-handed,Greatsword,5.13828,0.05044,100000
+barbarian-1,barbarian,1,12,true,Two-handed,Halberd,7.62621,0.0493,100000
+barbarian-1,barbarian,1,15,true,Two-handed,Halberd,6.07071,0.0496,100000
+barbarian-1,barbarian,1,18,true,Two-handed,Halberd,4.49309,0.05094,100000
+barbarian-1,barbarian,1,12,true,Two-handed,Maul,8.7811,0.05038,100000
+barbarian-1,barbarian,1,15,true,Two-handed,Maul,6.98904,0.04955,100000
+barbarian-1,barbarian,1,18,true,Two-handed,Maul,5.14904,0.0504,100000
+barbarian-1,barbarian,1,12,true,Two-handed,Pike,7.67694,0.05148,100000
+barbarian-1,barbarian,1,15,true,Two-handed,Pike,6.09112,0.05055,100000
+barbarian-1,barbarian,1,18,true,Two-handed,Pike,4.47627,0.05005,100000
+barbarian-1,barbarian,1,12,false,Versatile (two hands),Battleaxe,6.20999,0.04864,100000
+barbarian-1,barbarian,1,15,false,Versatile (two hands),Battleaxe,4.98521,0.05077,100000
+barbarian-1,barbarian,1,18,false,Versatile (two hands),Battleaxe,3.67765,0.05023,100000
+barbarian-1,barbarian,1,12,false,Versatile (two hands),Longsword,6.22066,0.04992,100000
+barbarian-1,barbarian,1,15,false,Versatile (two hands),Longsword,4.95724,0.05067,100000
+barbarian-1,barbarian,1,18,false,Versatile (two hands),Longsword,3.66862,0.04985,100000
+barbarian-1,barbarian,1,12,false,Versatile (two hands),Quarterstaff,5.45952,0.05003,100000
+barbarian-1,barbarian,1,15,false,Versatile (two hands),Quarterstaff,4.33658,0.04959,100000
+barbarian-1,barbarian,1,18,false,Versatile (two hands),Quarterstaff,3.25502,0.05189,100000
+barbarian-1,barbarian,1,12,false,Versatile (two hands),Spear,5.47303,0.04996,100000
+barbarian-1,barbarian,1,15,false,Versatile (two hands),Spear,4.34438,0.04945,100000
+barbarian-1,barbarian,1,18,false,Versatile (two hands),Spear,3.23748,0.05031,100000
+barbarian-1,barbarian,1,12,false,Versatile (two hands),Trident,5.4593,0.04945,100000
+barbarian-1,barbarian,1,15,false,Versatile (two hands),Trident,4.33854,0.04999,100000
+barbarian-1,barbarian,1,18,false,Versatile (two hands),Trident,3.22099,0.05044,100000
+barbarian-1,barbarian,1,12,false,Versatile (two hands),Warhammer,6.21616,0.05049,100000
+barbarian-1,barbarian,1,15,false,Versatile (two hands),Warhammer,4.96915,0.05048,100000
+barbarian-1,barbarian,1,18,false,Versatile (two hands),Warhammer,3.69518,0.05022,100000
+barbarian-1,barbarian,1,12,false,Dual wield,Club,5.86378,0.09995,100000
+barbarian-1,barbarian,1,15,false,Dual wield,Club,4.67321,0.10077,100000
+barbarian-1,barbarian,1,18,false,Dual wield,Club,3.45409,0.09924,100000
+barbarian-1,barbarian,1,12,false,Dual wield,Dagger,5.8496,0.10031,100000
+barbarian-1,barbarian,1,15,false,Dual wield,Dagger,4.65058,0.09992,100000
+barbarian-1,barbarian,1,18,false,Dual wield,Dagger,3.45932,0.09932,100000
+barbarian-1,barbarian,1,12,false,Dual wield,Handaxe,7.35248,0.10047,100000
+barbarian-1,barbarian,1,15,false,Dual wield,Handaxe,5.86022,0.09983,100000
+barbarian-1,barbarian,1,18,false,Dual wield,Handaxe,4.32793,0.09861,100000
+barbarian-1,barbarian,1,12,false,Dual wield,Light hammer,5.85486,0.10049,100000
+barbarian-1,barbarian,1,15,false,Dual wield,Light hammer,4.64826,0.10026,100000
+barbarian-1,barbarian,1,18,false,Dual wield,Light hammer,3.44164,0.0988,100000
+barbarian-1,barbarian,1,12,false,Dual wield,Scimitar,7.33868,0.0985,100000
+barbarian-1,barbarian,1,15,false,Dual wield,Scimitar,5.85439,0.09925,100000
+barbarian-1,barbarian,1,18,false,Dual wield,Scimitar,4.35286,0.1012,100000
+barbarian-1,barbarian,1,12,false,Dual wield,Shortsword,7.36101,0.09814,100000
+barbarian-1,barbarian,1,15,false,Dual wield,Shortsword,5.85229,0.09969,100000
+barbarian-1,barbarian,1,18,false,Dual wield,Shortsword,4.36392,0.10104,100000
+barbarian-1,barbarian,1,12,false,Dual wield,Sickle,5.83606,0.09819,100000
+barbarian-1,barbarian,1,15,false,Dual wield,Sickle,4.64157,0.10062,100000
+barbarian-1,barbarian,1,18,false,Dual wield,Sickle,3.45343,0.09816,100000
+barbarian-1,barbarian,1,12,false,Two-handed,Glaive,6.22944,0.04919,100000
+barbarian-1,barbarian,1,15,false,Two-handed,Glaive,4.92869,0.04881,100000
+barbarian-1,barbarian,1,18,false,Two-handed,Glaive,3.69912,0.05062,100000
+barbarian-1,barbarian,1,12,false,Two-handed,Greataxe,6.98415,0.05066,100000
+barbarian-1,barbarian,1,15,false,Two-handed,Greataxe,5.52403,0.04943,100000
+barbarian-1,barbarian,1,18,false,Two-handed,Greataxe,4.1602,0.04971,100000
+barbarian-1,barbarian,1,12,false,Two-handed,Greatclub,5.45208,0.05002,100000
+barbarian-1,barbarian,1,15,false,Two-handed,Greatclub,4.34639,0.05149,100000
+barbarian-1,barbarian,1,18,false,Two-handed,Greatclub,3.22524,0.04919,100000
+barbarian-1,barbarian,1,12,false,Two-handed,Greatsword,7.34964,0.04946,100000
+barbarian-1,barbarian,1,15,false,Two-handed,Greatsword,5.84963,0.04987,100000
+barbarian-1,barbarian,1,18,false,Two-handed,Greatsword,4.34361,0.04879,100000
+barbarian-1,barbarian,1,12,false,Two-handed,Halberd,6.19421,0.04994,100000
+barbarian-1,barbarian,1,15,false,Two-handed,Halberd,4.9131,0.04918,100000
+barbarian-1,barbarian,1,18,false,Two-handed,Halberd,3.65715,0.0504,100000
+barbarian-1,barbarian,1,12,false,Two-handed,Maul,7.36775,0.05024,100000
+barbarian-1,barbarian,1,15,false,Two-handed,Maul,5.8683,0.05016,100000
+barbarian-1,barbarian,1,18,false,Two-handed,Maul,4.37083,0.05024,100000
+barbarian-1,barbarian,1,12,false,Two-handed,Pike,6.24021,0.05048,100000
+barbarian-1,barbarian,1,15,false,Two-handed,Pike,4.96,0.0503,100000
+barbarian-1,barbarian,1,18,false,Two-handed,Pike,3.68497,0.05066,100000
+barbarian-5,barbarian,5,12,true,Versatile (two hands),Battleaxe,23.17859,0.19501,100000
+barbarian-5,barbarian,5,15,true,Versatile (two hands),Battleaxe,21.26058,0.19543,100000
+barbarian-5,barbarian,5,18,true,Versatile (two hands),Battleaxe,18.33264,0.19396,100000
+barbarian-5,barbarian,5,12,true,Versatile (two hands),Longsword,23.12958,0.19247,100000
+barbarian-5,barbarian,5,15,true,Versatile (two hands),Longsword,21.24207,0.19408,100000
+barbarian-5,barbarian,5,18,true,Versatile (two hands),Longsword,18.30918,0.19662,100000
+barbarian-5,barbarian,5,12,true,Versatile (two hands),Quarterstaff,21.03449,0.19667,100000
+barbarian-5,barbarian,5,15,true,Versatile (two hands),Quarterstaff,19.26703,0.19266,100000
+barbarian-5,barbarian,5,18,true,Versatile (two hands),Quarterstaff,16.60729,0.19438,100000
+barbarian-5,barbarian,5,12,true,Versatile (two hands),Spear,21.02249,0.19458,100000
+barbarian-5,barbarian,5,15,true,Versatile (two hands),Spear,19.29859,0.19373,100000
+barbarian-5,barbarian,5,18,true,Versatile (two hands),Spear,16.6236,0.19519,100000
+barbarian-5,barbarian,5,12,true,Versatile (two hands),Trident,21.07144,0.19667,100000
+barbarian-5,barbarian,5,15,true,Versatile (two hands),Trident,19.3252,0.19601,100000
+barbarian-5,barbarian,5,18,true,Versatile (two hands),Trident,16.59271,0.19262,100000
+barbarian-5,barbarian,5,12,true,Versatile (two hands),Warhammer,23.14905,0.19633,100000
+barbarian-5,barbarian,5,15,true,Versatile (two hands),Warhammer,21.23653,0.19463,100000
+barbarian-5,barbarian,5,18,true,Versatile (two hands),Warhammer,18.32404,0.19644,100000
+barbarian-5,barbarian,5,12,true,Dual wield,Club,21.35803,0.29259,100000
+barbarian-5,barbarian,5,15,true,Dual wield,Club,19.58679,0.29376,100000
+barbarian-5,barbarian,5,18,true,Dual wield,Club,16.87415,0.29188,100000
+barbarian-5,barbarian,5,12,true,Dual wield,Dagger,21.38941,0.2929,100000
+barbarian-5,barbarian,5,15,true,Dual wield,Dagger,19.59667,0.29254,100000
+barbarian-5,barbarian,5,18,true,Dual wield,Dagger,16.8486,0.29038,100000
+barbarian-5,barbarian,5,12,true,Dual wield,Handaxe,24.54055,0.29513,100000
+barbarian-5,barbarian,5,15,true,Dual wield,Handaxe,22.50863,0.28886,100000
+barbarian-5,barbarian,5,18,true,Dual wield,Handaxe,19.38718,0.2929,100000
+barbarian-5,barbarian,5,12,true,Dual wield,Light hammer,21.37632,0.2908,100000
+barbarian-5,barbarian,5,15,true,Dual wield,Light hammer,19.5967,0.29337,100000
+barbarian-5,barbarian,5,18,true,Dual wield,Light hammer,16.82419,0.29169,100000
+barbarian-5,barbarian,5,12,true,Dual wield,Scimitar,24.54637,0.29275,100000
+barbarian-5,barbarian,5,15,true,Dual wield,Scimitar,22.50946,0.29017,100000
+barbarian-5,barbarian,5,18,true,Dual wield,Scimitar,19.37569,0.29109,100000
+barbarian-5,barbarian,5,12,true,Dual wield,Shortsword,24.53677,0.29343,100000
+barbarian-5,barbarian,5,15,true,Dual wield,Shortsword,22.50325,0.29486,100000
+barbarian-5,barbarian,5,18,true,Dual wield,Shortsword,19.39099,0.29326,100000
+barbarian-5,barbarian,5,12,true,Dual wield,Sickle,21.37081,0.29525,100000
+barbarian-5,barbarian,5,15,true,Dual wield,Sickle,19.58373,0.29108,100000
+barbarian-5,barbarian,5,18,true,Dual wield,Sickle,16.84433,0.29206,100000
+barbarian-5,barbarian,5,12,true,Two-handed,Glaive,23.17303,0.19521,100000
+barbarian-5,barbarian,5,15,true,Two-handed,Glaive,21.24279,0.19275,100000
+barbarian-5,barbarian,5,18,true,Two-handed,Glaive,18.26908,0.19336,100000
+barbarian-5,barbarian,5,12,true,Two-handed,Greataxe,25.28393,0.19493,100000
+barbarian-5,barbarian,5,15,true,Two-handed,Greataxe,23.19736,0.19504,100000
+barbarian-5,barbarian,5,18,true,Two-handed,Greataxe,20.0213,0.1968,100000
+barbarian-5,barbarian,5,12,true,Two-handed,Greatclub,21.04129,0.194,100000
+barbarian-5,barbarian,5,15,true,Two-handed,Greatclub,19.31483,0.19412,100000
+barbarian-5,barbarian,5,18,true,Two-handed,Greatclub,16.60193,0.19393,100000
+barbarian-5,barbarian,5,12,true,Two-handed,Greatsword,26.31159,0.19317,100000
+barbarian-5,barbarian,5,15,true,Two-handed,Greatsword,24.20431,0.19553,100000
+barbarian-5,barbarian,5,18,true,Two-handed,Greatsword,20.86264,0.19426,100000
+barbarian-5,barbarian,5,12,true,Two-handed,Halberd,23.19386,0.19715,100000
+barbarian-5,barbarian,5,15,true,Two-handed,Halberd,21.26392,0.19575,100000
+barbarian-5,barbarian,5,18,true,Two-handed,Halberd,18.29974,0.1929,100000
+barbarian-5,barbarian,5,12,true,Two-handed,Maul,26.32814,0.19482,100000
+barbarian-5,barbarian,5,15,true,Two-handed,Maul,24.15159,0.19507,100000
+barbarian-5,barbarian,5,18,true,Two-handed,Maul,20.86051,0.19529,100000
+barbarian-5,barbarian,5,12,true,Two-handed,Pike,23.15198,0.19583,100000
+barbarian-5,barbarian,5,15,true,Two-handed,Pike,21.29841,0.19553,100000
+barbarian-5,barbarian,5,18,true,Two-handed,Pike,18.33794,0.19443,100000
+barbarian-5,barbarian,5,12,false,Versatile (two hands),Battleaxe,19.28112,0.19454,100000
+barbarian-5,barbarian,5,15,false,Versatile (two hands),Battleaxe,17.73548,0.19551,100000
+barbarian-5,barbarian,5,18,false,Versatile (two hands),Battleaxe,15.31661,0.19518,100000
+barbarian-5,barbarian,5,12,false,Versatile (two hands),Longsword,19.31945,0.19366,100000
+barbarian-5,barbarian,5,15,false,Versatile (two hands),Longsword,17.80201,0.19427,100000
+barbarian-5,barbarian,5,18,false,Versatile (two hands),Longsword,15.33032,0.1936,100000
+barbarian-5,barbarian,5,12,false,Versatile (two hands),Quarterstaff,17.19876,0.1938,100000
+barbarian-5,barbarian,5,15,false,Versatile (two hands),Quarterstaff,15.78429,0.19459,100000
+barbarian-5,barbarian,5,18,false,Versatile (two hands),Quarterstaff,13.62001,0.19292,100000
+barbarian-5,barbarian,5,12,false,Versatile (two hands),Spear,17.1804,0.19479,100000
+barbarian-5,barbarian,5,15,false,Versatile (two hands),Spear,15.78664,0.19513,100000
+barbarian-5,barbarian,5,18,false,Versatile (two hands),Spear,13.60898,0.19565,100000
+barbarian-5,barbarian,5,12,false,Versatile (two hands),Trident,17.19029,0.19573,100000
+barbarian-5,barbarian,5,15,false,Versatile (two hands),Trident,15.80997,0.19727,100000
+barbarian-5,barbarian,5,18,false,Versatile (two hands),Trident,13.64229,0.19656,100000
+barbarian-5,barbarian,5,12,false,Versatile (two hands),Warhammer,19.33549,0.19439,100000
+barbarian-5,barbarian,5,15,false,Versatile (two hands),Warhammer,17.74533,0.19471,100000
+barbarian-5,barbarian,5,18,false,Versatile (two hands),Warhammer,15.38503,0.19515,100000
+barbarian-5,barbarian,5,12,false,Dual wield,Club,15.61811,0.29521,100000
+barbarian-5,barbarian,5,15,false,Dual wield,Club,14.33359,0.29247,100000
+barbarian-5,barbarian,5,18,false,Dual wield,Club,12.37128,0.29246,100000
+barbarian-5,barbarian,5,12,false,Dual wield,Dagger,15.60359,0.29246,100000
+barbarian-5,barbarian,5,15,false,Dual wield,Dagger,14.33224,0.29239,100000
+barbarian-5,barbarian,5,18,false,Dual wield,Dagger,12.33948,0.29329,100000
+barbarian-5,barbarian,5,12,false,Dual wield,Handaxe,18.77846,0.29297,100000
+barbarian-5,barbarian,5,15,false,Dual wield,Handaxe,17.26457,0.29313,100000
+barbarian-5,barbarian,5,18,false,Dual wield,Handaxe,14.90413,0.29339,100000
+barbarian-5,barbarian,5,12,false,Dual wield,Light hammer,15.6228,0.29214,100000
+barbarian-5,barbarian,5,15,false,Dual wield,Light hammer,14.35278,0.29371,100000
+barbarian-5,barbarian,5,18,false,Dual wield,Light hammer,12.32949,0.29273,100000
+barbarian-5,barbarian,5,12,false,Dual wield,Scimitar,18.77419,0.29216,100000
+barbarian-5,barbarian,5,15,false,Dual wield,Scimitar,17.26924,0.29274,100000
+barbarian-5,barbarian,5,18,false,Dual wield,Scimitar,14.89702,0.29199,100000
+barbarian-5,barbarian,5,12,false,Dual wield,Shortsword,18.78172,0.29187,100000
+barbarian-5,barbarian,5,15,false,Dual wield,Shortsword,17.26704,0.29564,100000
+barbarian-5,barbarian,5,18,false,Dual wield,Shortsword,14.92859,0.29234,100000
+barbarian-5,barbarian,5,12,false,Dual wield,Sickle,15.61464,0.29389,100000
+barbarian-5,barbarian,5,15,false,Dual wield,Sickle,14.33054,0.2943,100000
+barbarian-5,barbarian,5,18,false,Dual wield,Sickle,12.32886,0.29307,100000
+barbarian-5,barbarian,5,12,false,Two-handed,Glaive,19.31745,0.19702,100000
+barbarian-5,barbarian,5,15,false,Two-handed,Glaive,17.74909,0.19452,100000
+barbarian-5,barbarian,5,18,false,Two-handed,Glaive,15.36962,0.19425,100000
+barbarian-5,barbarian,5,12,false,Two-handed,Greataxe,21.41932,0.19515,100000
+barbarian-5,barbarian,5,15,false,Two-handed,Greataxe,19.70551,0.19495,100000
+barbarian-5,barbarian,5,18,false,Two-handed,Greataxe,17.03513,0.19579,100000
+barbarian-5,barbarian,5,12,false,Two-handed,Greatclub,17.20478,0.19655,100000
+barbarian-5,barbarian,5,15,false,Two-handed,Greatclub,15.80858,0.19593,100000
+barbarian-5,barbarian,5,18,false,Two-handed,Greatclub,13.66723,0.19696,100000
+barbarian-5,barbarian,5,12,false,Two-handed,Greatsword,22.48712,0.19495,100000
+barbarian-5,barbarian,5,15,false,Two-handed,Greatsword,20.68691,0.19473,100000
+barbarian-5,barbarian,5,18,false,Two-handed,Greatsword,17.82321,0.19319,100000
+barbarian-5,barbarian,5,12,false,Two-handed,Halberd,19.31921,0.19427,100000
+barbarian-5,barbarian,5,15,false,Two-handed,Halberd,17.7587,0.19431,100000
+barbarian-5,barbarian,5,18,false,Two-handed,Halberd,15.33104,0.19393,100000
+barbarian-5,barbarian,5,12,false,Two-handed,Maul,22.49489,0.19466,100000
+barbarian-5,barbarian,5,15,false,Two-handed,Maul,20.64299,0.19453,100000
+barbarian-5,barbarian,5,18,false,Two-handed,Maul,17.82072,0.19333,100000
+barbarian-5,barbarian,5,12,false,Two-handed,Pike,19.33049,0.19665,100000
+barbarian-5,barbarian,5,15,false,Two-handed,Pike,17.78273,0.19561,100000
+barbarian-5,barbarian,5,18,false,Two-handed,Pike,15.36578,0.1965,100000
+barbarian-10,barbarian,10,12,true,Versatile (two hands),Battleaxe,28.89342,0.1953,100000
+barbarian-10,barbarian,10,15,true,Versatile (two hands),Battleaxe,27.47153,0.19398,100000
+barbarian-10,barbarian,10,18,true,Versatile (two hands),Battleaxe,24.83351,0.19475,100000
+barbarian-10,barbarian,10,12,true,Versatile (two hands),Longsword,28.90801,0.19559,100000
+barbarian-10,barbarian,10,15,true,Versatile (two hands),Longsword,27.45501,0.19437,100000
+barbarian-10,barbarian,10,18,true,Versatile (two hands),Longsword,24.82702,0.19585,100000
+barbarian-10,barbarian,10,12,true,Versatile (two hands),Quarterstaff,26.50579,0.19527,100000
+barbarian-10,barbarian,10,15,true,Versatile (two hands),Quarterstaff,25.19945,0.19478,100000
+barbarian-10,barbarian,10,18,true,Versatile (two hands),Quarterstaff,22.77535,0.19595,100000
+barbarian-10,barbarian,10,12,true,Versatile (two hands),Spear,26.48683,0.19225,100000
+barbarian-10,barbarian,10,15,true,Versatile (two hands),Spear,25.1465,0.19518,100000
+barbarian-10,barbarian,10,18,true,Versatile (two hands),Spear,22.73651,0.19494,100000
+barbarian-10,barbarian,10,12,true,Versatile (two hands),Trident,26.51369,0.1944,100000
+barbarian-10,barbarian,10,15,true,Versatile (two hands),Trident,25.20366,0.19548,100000
+barbarian-10,barbarian,10,18,true,Versatile (two hands),Trident,22.82862,0.19795,100000
+barbarian-10,barbarian,10,12,true,Versatile (two hands),Warhammer,28.89423,0.19615,100000
+barbarian-10,barbarian,10,15,true,Versatile (two hands),Warhammer,27.48042,0.19525,100000
+barbarian-10,barbarian,10,18,true,Versatile (two hands),Warhammer,24.78782,0.1951,100000
+barbarian-10,barbarian,10,12,true,Dual wield,Club,27.70037,0.29201,100000
+barbarian-10,barbarian,10,15,true,Dual wield,Club,26.31122,0.29306,100000
+barbarian-10,barbarian,10,18,true,Dual wield,Club,23.71774,0.29073,100000
+barbarian-10,barbarian,10,12,true,Dual wield,Dagger,27.69726,0.29228,100000
+barbarian-10,barbarian,10,15,true,Dual wield,Dagger,26.32258,0.29284,100000
+barbarian-10,barbarian,10,18,true,Dual wield,Dagger,23.73118,0.29186,100000
+barbarian-10,barbarian,10,12,true,Dual wield,Handaxe,31.25903,0.29275,100000
+barbarian-10,barbarian,10,15,true,Dual wield,Handaxe,29.67029,0.29117,100000
+barbarian-10,barbarian,10,18,true,Dual wield,Handaxe,26.83417,0.29287,100000
+barbarian-10,barbarian,10,12,true,Dual wield,Light hammer,27.69175,0.29115,100000
+barbarian-10,barbarian,10,15,true,Dual wield,Light hammer,26.29989,0.29154,100000
+barbarian-10,barbarian,10,18,true,Dual wield,Light hammer,23.7325,0.29207,100000
+barbarian-10,barbarian,10,12,true,Dual wield,Scimitar,31.24827,0.29275,100000
+barbarian-10,barbarian,10,15,true,Dual wield,Scimitar,29.66947,0.28947,100000
+barbarian-10,barbarian,10,18,true,Dual wield,Scimitar,26.86161,0.29488,100000
+barbarian-10,barbarian,10,12,true,Dual wield,Shortsword,31.27547,0.29519,100000
+barbarian-10,barbarian,10,15,true,Dual wield,Shortsword,29.7139,0.29334,100000
+barbarian-10,barbarian,10,18,true,Dual wield,Shortsword,26.84729,0.29075,100000
+barbarian-10,barbarian,10,12,true,Dual wield,Sickle,27.69032,0.29173,100000
+barbarian-10,barbarian,10,15,true,Dual wield,Sickle,26.31571,0.29266,100000
+barbarian-10,barbarian,10,18,true,Dual wield,Sickle,23.71347,0.29024,100000
+barbarian-10,barbarian,10,12,true,Two-handed,Glaive,28.91153,0.19562,100000
+barbarian-10,barbarian,10,15,true,Two-handed,Glaive,27.43969,0.194,100000
+barbarian-10,barbarian,10,18,true,Two-handed,Glaive,24.80604,0.19603,100000
+barbarian-10,barbarian,10,12,true,Two-handed,Greataxe,31.23753,0.19487,100000
+barbarian-10,barbarian,10,15,true,Two-handed,Greataxe,29.74567,0.19727,100000
+barbarian-10,barbarian,10,18,true,Two-handed,Greataxe,26.87031,0.19442,100000
+barbarian-10,barbarian,10,12,true,Two-handed,Greatclub,26.50522,0.19546,100000
+barbarian-10,barbarian,10,15,true,Two-handed,Greatclub,25.18896,0.19478,100000
+barbarian-10,barbarian,10,18,true,Two-handed,Greatclub,22.76588,0.19645,100000
+barbarian-10,barbarian,10,12,true,Two-handed,Greatsword,31.71785,0.19225,100000
+barbarian-10,barbarian,10,15,true,Two-handed,Greatsword,30.13012,0.1944,100000
+barbarian-10,barbarian,10,18,true,Two-handed,Greatsword,27.26453,0.19647,100000
+barbarian-10,barbarian,10,12,true,Two-handed,Halberd,28.90461,0.19548,100000
+barbarian-10,barbarian,10,15,true,Two-handed,Halberd,27.45411,0.19438,100000
+barbarian-10,barbarian,10,18,true,Two-handed,Halberd,24.85706,0.19667,100000
+barbarian-10,barbarian,10,12,true,Two-handed,Maul,31.76163,0.19745,100000
+barbarian-10,barbarian,10,15,true,Two-handed,Maul,30.15888,0.19255,100000
+barbarian-10,barbarian,10,18,true,Two-handed,Maul,27.25014,0.19549,100000
+barbarian-10,barbarian,10,12,true,Two-handed,Pike,28.90254,0.19735,100000
+barbarian-10,barbarian,10,15,true,Two-handed,Pike,27.46188,0.19531,100000
+barbarian-10,barbarian,10,18,true,Two-handed,Pike,24.85253,0.19545,100000
+barbarian-10,barbarian,10,12,false,Versatile (two hands),Battleaxe,22.95339,0.19452,100000
+barbarian-10,barbarian,10,15,false,Versatile (two hands),Battleaxe,21.81344,0.19661,100000
+barbarian-10,barbarian,10,18,false,Versatile (two hands),Battleaxe,19.80688,0.19683,100000
+barbarian-10,barbarian,10,12,false,Versatile (two hands),Longsword,22.94837,0.19645,100000
+barbarian-10,barbarian,10,15,false,Versatile (two hands),Longsword,21.80932,0.19555,100000
+barbarian-10,barbarian,10,18,false,Versatile (two hands),Longsword,19.77583,0.19349,100000
+barbarian-10,barbarian,10,12,false,Versatile (two hands),Quarterstaff,20.59344,0.19649,100000
+barbarian-10,barbarian,10,15,false,Versatile (two hands),Quarterstaff,19.59613,0.1968,100000
+barbarian-10,barbarian,10,18,false,Versatile (two hands),Quarterstaff,17.70408,0.19421,100000
+barbarian-10,barbarian,10,12,false,Versatile (two hands),Spear,20.56745,0.19483,100000
+barbarian-10,barbarian,10,15,false,Versatile (two hands),Spear,19.58013,0.19617,100000
+barbarian-10,barbarian,10,18,false,Versatile (two hands),Spear,17.69711,0.19642,100000
+barbarian-10,barbarian,10,12,false,Versatile (two hands),Trident,20.54774,0.19464,100000
+barbarian-10,barbarian,10,15,false,Versatile (two hands),Trident,19.59708,0.1955,100000
+barbarian-10,barbarian,10,18,false,Versatile (two hands),Trident,17.73544,0.19528,100000
+barbarian-10,barbarian,10,12,false,Versatile (two hands),Warhammer,22.9399,0.195,100000
+barbarian-10,barbarian,10,15,false,Versatile (two hands),Warhammer,21.84234,0.19574,100000
+barbarian-10,barbarian,10,18,false,Versatile (two hands),Warhammer,19.75984,0.19304,100000
+barbarian-10,barbarian,10,12,false,Dual wield,Club,18.77768,0.29152,100000
+barbarian-10,barbarian,10,15,false,Dual wield,Club,17.86663,0.29259,100000
+barbarian-10,barbarian,10,18,false,Dual wield,Club,16.16904,0.29374,100000
+barbarian-10,barbarian,10,12,false,Dual wield,Dagger,18.7923,0.29361,100000
+barbarian-10,barbarian,10,15,false,Dual wield,Dagger,17.87617,0.29289,100000
+barbarian-10,barbarian,10,18,false,Dual wield,Dagger,16.17868,0.29302,100000
+barbarian-10,barbarian,10,12,false,Dual wield,Handaxe,22.34992,0.29358,100000
+barbarian-10,barbarian,10,15,false,Dual wield,Handaxe,21.26591,0.29302,100000
+barbarian-10,barbarian,10,18,false,Dual wield,Handaxe,19.25687,0.29068,100000
+barbarian-10,barbarian,10,12,false,Dual wield,Light hammer,18.79273,0.29322,100000
+barbarian-10,barbarian,10,15,false,Dual wield,Light hammer,17.85244,0.29213,100000
+barbarian-10,barbarian,10,18,false,Dual wield,Light hammer,16.16391,0.29308,100000
+barbarian-10,barbarian,10,12,false,Dual wield,Scimitar,22.33149,0.29205,100000
+barbarian-10,barbarian,10,15,false,Dual wield,Scimitar,21.2718,0.29396,100000
+barbarian-10,barbarian,10,18,false,Dual wield,Scimitar,19.2613,0.29197,100000
+barbarian-10,barbarian,10,12,false,Dual wield,Shortsword,22.32834,0.28972,100000
+barbarian-10,barbarian,10,15,false,Dual wield,Shortsword,21.27758,0.29382,100000
+barbarian-10,barbarian,10,18,false,Dual wield,Shortsword,19.24473,0.28964,100000
+barbarian-10,barbarian,10,12,false,Dual wield,Sickle,18.78068,0.29423,100000
+barbarian-10,barbarian,10,15,false,Dual wield,Sickle,17.88498,0.29284,100000
+barbarian-10,barbarian,10,18,false,Dual wield,Sickle,16.18465,0.29287,100000
+barbarian-10,barbarian,10,12,false,Two-handed,Glaive,22.90471,0.1932,100000
+barbarian-10,barbarian,10,15,false,Two-handed,Glaive,21.88518,0.19653,100000
+barbarian-10,barbarian,10,18,false,Two-handed,Glaive,19.74874,0.19369,100000
+barbarian-10,barbarian,10,12,false,Two-handed,Greataxe,25.28062,0.19406,100000
+barbarian-10,barbarian,10,15,false,Two-handed,Greataxe,24.08305,0.19549,100000
+barbarian-10,barbarian,10,18,false,Two-handed,Greataxe,21.88731,0.19656,100000
+barbarian-10,barbarian,10,12,false,Two-handed,Greatclub,20.54975,0.19428,100000
+barbarian-10,barbarian,10,15,false,Two-handed,Greatclub,19.59305,0.19617,100000
+barbarian-10,barbarian,10,18,false,Two-handed,Greatclub,17.7384,0.19654,100000
+barbarian-10,barbarian,10,12,false,Two-handed,Greatsword,25.80607,0.19635,100000
+barbarian-10,barbarian,10,15,false,Two-handed,Greatsword,24.52633,0.19414,100000
+barbarian-10,barbarian,10,18,false,Two-handed,Greatsword,22.21276,0.19807,100000
+barbarian-10,barbarian,10,12,false,Two-handed,Halberd,22.90689,0.19385,100000
+barbarian-10,barbarian,10,15,false,Two-handed,Halberd,21.85208,0.19386,100000
+barbarian-10,barbarian,10,18,false,Two-handed,Halberd,19.79682,0.19571,100000
+barbarian-10,barbarian,10,12,false,Two-handed,Maul,25.79594,0.19565,100000
+barbarian-10,barbarian,10,15,false,Two-handed,Maul,24.60618,0.19763,100000
+barbarian-10,barbarian,10,18,false,Two-handed,Maul,22.16083,0.1938,100000
+barbarian-10,barbarian,10,12,false,Two-handed,Pike,22.9204,0.19464,100000
+barbarian-10,barbarian,10,15,false,Two-handed,Pike,21.86763,0.19599,100000
+barbarian-10,barbarian,10,18,false,Two-handed,Pike,19.79604,0.19407,100000
+ranger-1,ranger,1,12,false,Versatile (two hands),Battleaxe,6.20528,0.04931,100000
+ranger-1,ranger,1,15,false,Versatile (two hands),Battleaxe,4.97301,0.05059,100000
+ranger-1,ranger,1,18,false,Versatile (two hands),Battleaxe,3.68102,0.04977,100000
+ranger-1,ranger,1,12,false,Versatile (two hands),Longsword,6.21303,0.0499,100000
+ranger-1,ranger,1,15,false,Versatile (two hands),Longsword,4.9708,0.05035,100000
+ranger-1,ranger,1,18,false,Versatile (two hands),Longsword,3.66975,0.04973,100000
+ranger-1,ranger,1,12,false,Versatile (two hands),Quarterstaff,5.46103,0.0501,100000
+ranger-1,ranger,1,15,false,Versatile (two hands),Quarterstaff,4.3678,0.04967,100000
+ranger-1,ranger,1,18,false,Versatile (two hands),Quarterstaff,3.22397,0.05179,100000
+ranger-1,ranger,1,12,false,Versatile (two hands),Spear,5.49522,0.05073,100000
+ranger-1,ranger,1,15,false,Versatile (two hands),Spear,4.35025,0.0506,100000
+ranger-1,ranger,1,18,false,Versatile (two hands),Spear,3.24411,0.05079,100000
+ranger-1,ranger,1,12,false,Versatile (two hands),Trident,5.46274,0.04975,100000
+ranger-1,ranger,1,15,false,Versatile (two hands),Trident,4.33074,0.04896,100000
+ranger-1,ranger,1,18,false,Versatile (two hands),Trident,3.22176,0.05042,100000
+ranger-1,ranger,1,12,false,Versatile (two hands),Warhammer,6.23622,0.04986,100000
+ranger-1,ranger,1,15,false,Versatile (two hands),Warhammer,4.94144,0.04976,100000
+ranger-1,ranger,1,18,false,Versatile (two hands),Warhammer,3.66824,0.04959,100000
+ranger-1,ranger,1,12,false,Dual wield,Club,5.8608,0.10184,100000
+ranger-1,ranger,1,15,false,Dual wield,Club,4.63307,0.09891,100000
+ranger-1,ranger,1,18,false,Dual wield,Club,3.4379,0.09856,100000
+ranger-1,ranger,1,12,false,Dual wield,Dagger,5.84557,0.09925,100000
+ranger-1,ranger,1,15,false,Dual wield,Dagger,4.66011,0.10169,100000
+ranger-1,ranger,1,18,false,Dual wield,Dagger,3.45898,0.10132,100000
+ranger-1,ranger,1,12,false,Dual wield,Handaxe,7.35371,0.10143,100000
+ranger-1,ranger,1,15,false,Dual wield,Handaxe,5.83578,0.09826,100000
+ranger-1,ranger,1,18,false,Dual wield,Handaxe,4.3506,0.1,100000
+ranger-1,ranger,1,12,false,Dual wield,Light hammer,5.86072,0.09956,100000
+ranger-1,ranger,1,15,false,Dual wield,Light hammer,4.62152,0.10007,100000
+ranger-1,ranger,1,18,false,Dual wield,Light hammer,3.45137,0.09815,100000
+ranger-1,ranger,1,12,false,Dual wield,Scimitar,7.34935,0.10105,100000
+ranger-1,ranger,1,15,false,Dual wield,Scimitar,5.83818,0.0982,100000
+ranger-1,ranger,1,18,false,Dual wield,Scimitar,4.36178,0.10022,100000
+ranger-1,ranger,1,12,false,Dual wield,Shortsword,7.34696,0.09824,100000
+ranger-1,ranger,1,15,false,Dual wield,Shortsword,5.861,0.09968,100000
+ranger-1,ranger,1,18,false,Dual wield,Shortsword,4.34303,0.10012,100000
+ranger-1,ranger,1,12,false,Dual wield,Sickle,5.85168,0.10073,100000
+ranger-1,ranger,1,15,false,Dual wield,Sickle,4.64213,0.09827,100000
+ranger-1,ranger,1,18,false,Dual wield,Sickle,3.44875,0.10109,100000
+ranger-1,ranger,1,12,false,Two-handed,Glaive,6.22464,0.0496,100000
+ranger-1,ranger,1,15,false,Two-handed,Glaive,4.95688,0.04953,100000
+ranger-1,ranger,1,18,false,Two-handed,Glaive,3.6778,0.04978,100000
+ranger-1,ranger,1,12,false,Two-handed,Greataxe,6.95827,0.04883,100000
+ranger-1,ranger,1,15,false,Two-handed,Greataxe,5.57335,0.05014,100000
+ranger-1,ranger,1,18,false,Two-handed,Greataxe,4.12753,0.05017,100000
+ranger-1,ranger,1,12,false,Two-handed,Greatclub,5.4767,0.0487,100000
+ranger-1,ranger,1,15,false,Two-handed,Greatclub,4.34058,0.04951,100000
+ranger-1,ranger,1,18,false,Two-handed,Greatclub,3.21672,0.04975,100000
+ranger-1,ranger,1,12,false,Two-handed,Greatsword,7.33635,0.04918,100000
+ranger-1,ranger,1,15,false,Two-handed,Greatsword,5.85363,0.04906,100000
+ranger-1,ranger,1,18,false,Two-handed,Greatsword,4.35798,0.04949,100000
+ranger-1,ranger,1,12,false,Two-handed,Halberd,6.23096,0.05057,100000
+ranger-1,ranger,1,15,false,Two-handed,Halberd,4.94247,0.05041,100000
+ranger-1,ranger,1,18,false,Two-handed,Halberd,3.67149,0.04949,100000
+ranger-1,ranger,1,12,false,Two-handed,Maul,7.35144,0.04979,100000
+ranger-1,ranger,1,15,false,Two-handed,Maul,5.86244,0.05159,100000
+ranger-1,ranger,1,18,false,Two-handed,Maul,4.37624,0.0513,100000
+ranger-1,ranger,1,12,false,Two-handed,Pike,6.2421,0.05054,100000
+ranger-1,ranger,1,15,false,Two-handed,Pike,4.93043,0.04915,100000
+ranger-1,ranger,1,18,false,Two-handed,Pike,3.65581,0.04973,100000
+ranger-5,ranger,5,12,false,Versatile (two hands),Battleaxe,15.77764,0.10153,100000
+ranger-5,ranger,5,15,false,Versatile (two hands),Battleaxe,12.86261,0.09883,100000
+ranger-5,ranger,5,18,false,Versatile (two hands),Battleaxe,10.06059,0.09966,100000
+ranger-5,ranger,5,12,false,Versatile (two hands),Longsword,15.72724,0.09922,100000
+ranger-5,ranger,5,15,false,Versatile (two hands),Longsword,12.92648,0.10041,100000
+ranger-5,ranger,5,18,false,Versatile (two hands),Longsword,10.06506,0.10001,100000
+ranger-5,ranger,5,12,false,Versatile (two hands),Quarterstaff,14.05792,0.09963,100000
+ranger-5,ranger,5,15,false,Versatile (two hands),Quarterstaff,11.49584,0.10004,100000
+ranger-5,ranger,5,18,false,Versatile (two hands),Quarterstaff,8.94784,0.09951,100000
+ranger-5,ranger,5,12,false,Versatile (two hands),Spear,14.05282,0.10044,100000
+ranger-5,ranger,5,15,false,Versatile (two hands),Spear,11.48368,0.10032,100000
+ranger-5,ranger,5,18,false,Versatile (two hands),Spear,8.93515,0.10023,100000
+ranger-5,ranger,5,12,false,Versatile (two hands),Trident,14.08226,0.10164,100000
+ranger-5,ranger,5,15,false,Versatile (two hands),Trident,11.50028,0.10006,100000
+ranger-5,ranger,5,18,false,Versatile (two hands),Trident,8.93772,0.09805,100000
+ranger-5,ranger,5,12,false,Versatile (two hands),Warhammer,15.75931,0.09895,100000
+ranger-5,ranger,5,15,false,Versatile (two hands),Warhammer,12.91688,0.10067,100000
+ranger-5,ranger,5,18,false,Versatile (two hands),Warhammer,10.02352,0.10044,100000
+ranger-5,ranger,5,12,false,Dual wield,Club,12.75127,0.14921,100000
+ranger-5,ranger,5,15,false,Dual wield,Club,10.4401,0.1508,100000
+ranger-5,ranger,5,18,false,Dual wield,Club,8.11093,0.15044,100000
+ranger-5,ranger,5,12,false,Dual wield,Dagger,12.75522,0.14924,100000
+ranger-5,ranger,5,15,false,Dual wield,Dagger,10.44456,0.14795,100000
+ranger-5,ranger,5,18,false,Dual wield,Dagger,8.16017,0.15101,100000
+ranger-5,ranger,5,12,false,Dual wield,Handaxe,15.29833,0.15111,100000
+ranger-5,ranger,5,15,false,Dual wield,Handaxe,12.56136,0.14844,100000
+ranger-5,ranger,5,18,false,Dual wield,Handaxe,9.80447,0.15021,100000
+ranger-5,ranger,5,12,false,Dual wield,Light hammer,12.77893,0.15129,100000
+ranger-5,ranger,5,15,false,Dual wield,Light hammer,10.42701,0.15145,100000
+ranger-5,ranger,5,18,false,Dual wield,Light hammer,8.12238,0.14816,100000
+ranger-5,ranger,5,12,false,Dual wield,Scimitar,15.32807,0.15142,100000
+ranger-5,ranger,5,15,false,Dual wield,Scimitar,12.52044,0.14942,100000
+ranger-5,ranger,5,18,false,Dual wield,Scimitar,9.77628,0.15087,100000
+ranger-5,ranger,5,12,false,Dual wield,Shortsword,15.33185,0.14982,100000
+ranger-5,ranger,5,15,false,Dual wield,Shortsword,12.52016,0.14983,100000
+ranger-5,ranger,5,18,false,Dual wield,Shortsword,9.75242,0.14967,100000
+ranger-5,ranger,5,12,false,Dual wield,Sickle,12.7877,0.1484,100000
+ranger-5,ranger,5,15,false,Dual wield,Sickle,10.47972,0.15128,100000
+ranger-5,ranger,5,18,false,Dual wield,Sickle,8.15582,0.15214,100000
+ranger-5,ranger,5,12,false,Two-handed,Glaive,15.77672,0.09953,100000
+ranger-5,ranger,5,15,false,Two-handed,Glaive,12.91343,0.10003,100000
+ranger-5,ranger,5,18,false,Two-handed,Glaive,10.04939,0.09982,100000
+ranger-5,ranger,5,12,false,Two-handed,Greataxe,17.39553,0.09936,100000
+ranger-5,ranger,5,15,false,Two-handed,Greataxe,14.30119,0.09963,100000
+ranger-5,ranger,5,18,false,Two-handed,Greataxe,11.17404,0.10073,100000
+ranger-5,ranger,5,12,false,Two-handed,Greatclub,14.01702,0.09972,100000
+ranger-5,ranger,5,15,false,Two-handed,Greatclub,11.4879,0.09964,100000
+ranger-5,ranger,5,18,false,Two-handed,Greatclub,8.94619,0.10097,100000
+ranger-5,ranger,5,12,false,Two-handed,Greatsword,18.26479,0.10023,100000
+ranger-5,ranger,5,15,false,Two-handed,Greatsword,15.03855,0.10084,100000
+ranger-5,ranger,5,18,false,Two-handed,Greatsword,11.73406,0.10129,100000
+ranger-5,ranger,5,12,false,Two-handed,Halberd,15.7524,0.10026,100000
+ranger-5,ranger,5,15,false,Two-handed,Halberd,12.94245,0.09947,100000
+ranger-5,ranger,5,18,false,Two-handed,Halberd,10.07293,0.10073,100000
+ranger-5,ranger,5,12,false,Two-handed,Maul,18.3305,0.09991,100000
+ranger-5,ranger,5,15,false,Two-handed,Maul,15.01126,0.1002,100000
+ranger-5,ranger,5,18,false,Two-handed,Maul,11.70829,0.10033,100000
+ranger-5,ranger,5,12,false,Two-handed,Pike,15.7926,0.10004,100000
+ranger-5,ranger,5,15,false,Two-handed,Pike,12.90969,0.09998,100000
+ranger-5,ranger,5,18,false,Two-handed,Pike,10.05928,0.10042,100000
+fighter-1,fighter,1,12,false,Versatile (two hands),Battleaxe,6.2363,0.05056,100000
+fighter-1,fighter,1,15,false,Versatile (two hands),Battleaxe,4.92423,0.04948,100000
+fighter-1,fighter,1,18,false,Versatile (two hands),Battleaxe,3.66711,0.04897,100000
+fighter-1,fighter,1,12,false,Versatile (two hands),Longsword,6.20751,0.04942,100000
+fighter-1,fighter,1,15,false,Versatile (two hands),Longsword,4.97853,0.05018,100000
+fighter-1,fighter,1,18,false,Versatile (two hands),Longsword,3.6548,0.04906,100000
+fighter-1,fighter,1,12,false,Versatile (two hands),Quarterstaff,5.46967,0.05081,100000
+fighter-1,fighter,1,15,false,Versatile (two hands),Quarterstaff,4.35979,0.04975,100000
+fighter-1,fighter,1,18,false,Versatile (two hands),Quarterstaff,3.21737,0.04906,100000
+fighter-1,fighter,1,12,false,Versatile (two hands),Spear,5.45675,0.0507,100000
+fighter-1,fighter,1,15,false,Versatile (two hands),Spear,4.37858,0.0509,100000
+fighter-1,fighter,1,18,false,Versatile (two hands),Spear,3.22555,0.05102,100000
+fighter-1,fighter,1,12,false,Versatile (two hands),Trident,5.44385,0.04938,100000
+fighter-1,fighter,1,15,false,Versatile (two hands),Trident,4.32365,0.04915,100000
+fighter-1,fighter,1,18,false,Versatile (two hands),Trident,3.22967,0.05075,100000
+fighter-1,fighter,1,12,false,Versatile (two hands),Warhammer,6.22332,0.0506,100000
+fighter-1,fighter,1,15,false,Versatile (two hands),Warhammer,4.97941,0.05109,100000
+fighter-1,fighter,1,18,false,Versatile (two hands),Warhammer,3.6813,0.05101,100000
+fighter-1,fighter,1,12,false,Dual wield,Club,5.84134,0.10131,100000
+fighter-1,fighter,1,15,false,Dual wield,Club,4.65313,0.10029,100000
+fighter-1,fighter,1,18,false,Dual wield,Club,3.43725,0.09992,100000
+fighter-1,fighter,1,12,false,Dual wield,Dagger,5.85618,0.10021,100000
+fighter-1,fighter,1,15,false,Dual wield,Dagger,4.64747,0.09815,100000
+fighter-1,fighter,1,18,false,Dual wield,Dagger,3.45863,0.10028,100000
+fighter-1,fighter,1,12,false,Dual wield,Handaxe,7.33981,0.09994,100000
+fighter-1,fighter,1,15,false,Dual wield,Handaxe,5.88168,0.10003,100000
+fighter-1,fighter,1,18,false,Dual wield,Handaxe,4.35886,0.10112,100000
+fighter-1,fighter,1,12,false,Dual wield,Light hammer,5.85003,0.0988,100000
+fighter-1,fighter,1,15,false,Dual wield,Light hammer,4.67759,0.09982,100000
+fighter-1,fighter,1,18,false,Dual wield,Light hammer,3.45855,0.10069,100000
+fighter-1,fighter,1,12,false,Dual wield,Scimitar,7.36144,0.10038,100000
+fighter-1,fighter,1,15,false,Dual wield,Scimitar,5.83338,0.09933,100000
+fighter-1,fighter,1,18,false,Dual wield,Scimitar,4.3302,0.10068,100000
+fighter-1,fighter,1,12,false,Dual wield,Shortsword,7.36006,0.09961,100000
+fighter-1,fighter,1,15,false,Dual wield,Shortsword,5.83007,0.09922,100000
+fighter-1,fighter,1,18,false,Dual wield,Shortsword,4.34319,0.09917,100000
+fighter-1,fighter,1,12,false,Dual wield,Sickle,5.84965,0.10104,100000
+fighter-1,fighter,1,15,false,Dual wield,Sickle,4.64279,0.10105,100000
+fighter-1,fighter,1,18,false,Dual wield,Sickle,3.4734,0.09969,100000
+fighter-1,fighter,1,12,false,Two-handed,Glaive,6.21909,0.04893,100000
+fighter-1,fighter,1,15,false,Two-handed,Glaive,4.96303,0.05063,100000
+fighter-1,fighter,1,18,false,Two-handed,Glaive,3.67544,0.0505,100000
+fighter-1,fighter,1,12,false,Two-handed,Greataxe,6.95935,0.04979,100000
+fighter-1,fighter,1,15,false,Two-handed,Greataxe,5.56747,0.04949,100000
+fighter-1,fighter,1,18,false,Two-handed,Greataxe,4.11824,0.04878,100000
+fighter-1,fighter,1,12,false,Two-handed,Greatclub,5.4743,0.05088,100000
+fighter-1,fighter,1,15,false,Two-handed,Greatclub,4.33004,0.0492,100000
+fighter-1,fighter,1,18,false,Two-handed,Greatclub,3.23726,0.05077,100000
+fighter-1,fighter,1,12,false,Two-handed,Greatsword,7.33816,0.04998,100000
+fighter-1,fighter,1,15,false,Two-handed,Greatsword,5.83381,0.04917,100000
+fighter-1,fighter,1,18,false,Two-handed,Greatsword,4.34091,0.04963,100000
+fighter-1,fighter,1,12,false,Two-handed,Halberd,6.23798,0.04956,100000
+fighter-1,fighter,1,15,false,Two-handed,Halberd,4.95561,0.05094,100000
+fighter-1,fighter,1,18,false,Two-handed,Halberd,3.68152,0.05091,100000
+fighter-1,fighter,1,12,false,Two-handed,Maul,7.35285,0.04942,100000
+fighter-1,fighter,1,15,false,Two-handed,Maul,5.84429,0.04988,100000
+fighter-1,fighter,1,18,false,Two-handed,Maul,4.37294,0.05028,100000
+fighter-1,fighter,1,12,false,Two-handed,Pike,6.20486,0.05009,100000
+fighter-1,fighter,1,15,false,Two-handed,Pike,4.96548,0.049,100000
+fighter-1,fighter,1,18,false,Two-handed,Pike,3.68851,0.05013,100000
+fighter-5,fighter,5,12,false,Versatile (two hands),Battleaxe,15.75723,0.09843,100000
+fighter-5,fighter,5,15,false,Versatile (two hands),Battleaxe,12.90882,0.09987,100000
+fighter-5,fighter,5,18,false,Versatile (two hands),Battleaxe,10.06531,0.09979,100000
+fighter-5,fighter,5,12,false,Versatile (two hands),Longsword,15.74754,0.09966,100000
+fighter-5,fighter,5,15,false,Versatile (two hands),Longsword,12.90439,0.09982,100000
+fighter-5,fighter,5,18,false,Versatile (two hands),Longsword,10.08302,0.0997,100000
+fighter-5,fighter,5,12,false,Versatile (two hands),Quarterstaff,14.07307,0.1012,100000
+fighter-5,fighter,5,15,false,Versatile (two hands),Quarterstaff,11.48576,0.09978,100000
+fighter-5,fighter,5,18,false,Versatile (two hands),Quarterstaff,8.97938,0.09913,100000
+fighter-5,fighter,5,12,false,Versatile (two hands),Spear,14.06871,0.09927,100000
+fighter-5,fighter,5,15,false,Versatile (two hands),Spear,11.5139,0.09957,100000
+fighter-5,fighter,5,18,false,Versatile (two hands),Spear,8.96224,0.09997,100000
+fighter-5,fighter,5,12,false,Versatile (two hands),Trident,14.0516,0.10038,100000
+fighter-5,fighter,5,15,false,Versatile (two hands),Trident,11.49803,0.09942,100000
+fighter-5,fighter,5,18,false,Versatile (two hands),Trident,8.95031,0.10156,100000
+fighter-5,fighter,5,12,false,Versatile (two hands),Warhammer,15.76366,0.102,100000
+fighter-5,fighter,5,15,false,Versatile (two hands),Warhammer,12.92942,0.1013,100000
+fighter-5,fighter,5,18,false,Versatile (two hands),Warhammer,10.06925,0.1011,100000
+fighter-5,fighter,5,12,false,Dual wield,Club,12.78499,0.15129,100000
+fighter-5,fighter,5,15,false,Dual wield,Club,10.45944,0.14935,100000
+fighter-5,fighter,5,18,false,Dual wield,Club,8.12723,0.14888,100000
+fighter-5,fighter,5,12,false,Dual wield,Dagger,12.77265,0.14889,100000
+fighter-5,fighter,5,15,false,Dual wield,Dagger,10.46402,0.15043,100000
+fighter-5,fighter,5,18,false,Dual wield,Dagger,8.11919,0.14875,100000
+fighter-5,fighter,5,12,false,Dual wield,Handaxe,15.33258,0.15126,100000
+fighter-5,fighter,5,15,false,Dual wield,Handaxe,12.525,0.14764,100000
+fighter-5,fighter,5,18,false,Dual wield,Handaxe,9.74469,0.14977,100000
+fighter-5,fighter,5,12,false,Dual wield,Light hammer,12.76655,0.14867,100000
+fighter-5,fighter,5,15,false,Dual wield,Light hammer,10.46433,0.15082,100000
+fighter-5,fighter,5,18,false,Dual wield,Light hammer,8.09852,0.15065,100000
+fighter-5,fighter,5,12,false,Dual wield,Scimitar,15.3299,0.15107,100000
+fighter-5,fighter,5,15,false,Dual wield,Scimitar,12.52821,0.14792,100000
+fighter-5,fighter,5,18,false,Dual wield,Scimitar,9.75707,0.14897,100000
+fighter-5,fighter,5,12,false,Dual wield,Shortsword,15.30574,0.14898,100000
+fighter-5,fighter,5,15,false,Dual wield,Shortsword,12.55617,0.15128,100000
+fighter-5,fighter,5,18,false,Dual wield,Shortsword,9.76611,0.14935,100000
+fighter-5,fighter,5,12,false,Dual wield,Sickle,12.78576,0.15088,100000
+fighter-5,fighter,5,15,false,Dual wield,Sickle,10.45023,0.14825,100000
+fighter-5,fighter,5,18,false,Dual wield,Sickle,8.09822,0.14974,100000
+fighter-5,fighter,5,12,false,Two-handed,Glaive,15.74493,0.09912,100000
+fighter-5,fighter,5,15,false,Two-handed,Glaive,12.86603,0.09949,100000
+fighter-5,fighter,5,18,false,Two-handed,Glaive,10.02554,0.09982,100000
+fighter-5,fighter,5,12,false,Two-handed,Greataxe,17.43769,0.0995,100000
+fighter-5,fighter,5,15,false,Two-handed,Greataxe,14.31524,0.10021,100000
+fighter-5,fighter,5,18,false,Two-handed,Greataxe,11.14687,0.10109,100000
+fighter-5,fighter,5,12,false,Two-handed,Greatclub,14.03575,0.10002,100000
+fighter-5,fighter,5,15,false,Two-handed,Greatclub,11.53421,0.10113,100000
+fighter-5,fighter,5,18,false,Two-handed,Greatclub,8.94082,0.1009,100000
+fighter-5,fighter,5,12,false,Two-handed,Greatsword,18.31906,0.1004,100000
+fighter-5,fighter,5,15,false,Two-handed,Greatsword,14.99374,0.09976,100000
+fighter-5,fighter,5,18,false,Two-handed,Greatsword,11.72714,0.10016,100000
+fighter-5,fighter,5,12,false,Two-handed,Halberd,15.70512,0.09907,100000
+fighter-5,fighter,5,15,false,Two-handed,Halberd,12.87953,0.09904,100000
+fighter-5,fighter,5,18,false,Two-handed,Halberd,10.05289,0.09961,100000
+fighter-5,fighter,5,12,false,Two-handed,Maul,18.31102,0.09946,100000
+fighter-5,fighter,5,15,false,Two-handed,Maul,15.0635,0.101,100000
+fighter-5,fighter,5,18,false,Two-handed,Maul,11.71135,0.10097,100000
+fighter-5,fighter,5,12,false,Two-handed,Pike,15.75608,0.09963,100000
+fighter-5,fighter,5,15,false,Two-handed,Pike,12.89676,0.09915,100000
+fighter-5,fighter,5,18,false,Two-handed,Pike,10.0415,0.1011,100000
+ranger-10,ranger,10,12,false,Versatile (two hands),Battleaxe,19.48507,0.09942,100000
+ranger-10,ranger,10,15,false,Versatile (two hands),Battleaxe,16.33681,0.10138,100000
+ranger-10,ranger,10,18,false,Versatile (two hands),Battleaxe,13.17314,0.10071,100000
+ranger-10,ranger,10,12,false,Versatile (two hands),Longsword,19.44929,0.10178,100000
+ranger-10,ranger,10,15,false,Versatile (two hands),Longsword,16.328,0.10039,100000
+ranger-10,ranger,10,18,false,Versatile (two hands),Longsword,13.161,0.10017,100000
+ranger-10,ranger,10,12,false,Versatile (two hands),Quarterstaff,17.53641,0.09969,100000
+ranger-10,ranger,10,15,false,Versatile (two hands),Quarterstaff,14.68629,0.1004,100000
+ranger-10,ranger,10,18,false,Versatile (two hands),Quarterstaff,11.86957,0.10008,100000
+ranger-10,ranger,10,12,false,Versatile (two hands),Spear,17.53793,0.09913,100000
+ranger-10,ranger,10,15,false,Versatile (two hands),Spear,14.6906,0.10004,100000
+ranger-10,ranger,10,18,false,Versatile (two hands),Spear,11.86039,0.09938,100000
+ranger-10,ranger,10,12,false,Versatile (two hands),Trident,17.55762,0.10063,100000
+ranger-10,ranger,10,15,false,Versatile (two hands),Trident,14.70771,0.09875,100000
+ranger-10,ranger,10,18,false,Versatile (two hands),Trident,11.86888,0.10038,100000
+ranger-10,ranger,10,12,false,Versatile (two hands),Warhammer,19.44398,0.09993,100000
+ranger-10,ranger,10,15,false,Versatile (two hands),Warhammer,16.26708,0.09949,100000
+ranger-10,ranger,10,18,false,Versatile (two hands),Warhammer,13.18891,0.09907,100000
+ranger-10,ranger,10,12,false,Dual wield,Club,16.13134,0.14906,100000
+ranger-10,ranger,10,15,false,Dual wield,Club,13.5015,0.15137,100000
+ranger-10,ranger,10,18,false,Dual wield,Club,10.87683,0.14951,100000
+ranger-10,ranger,10,12,false,Dual wield,Dagger,16.10639,0.14839,100000
+ranger-10,ranger,10,15,false,Dual wield,Dagger,13.48402,0.1494,100000
+ranger-10,ranger,10,18,false,Dual wield,Dagger,10.86532,0.14908,100000
+ranger-10,ranger,10,12,false,Dual wield,Handaxe,18.97569,0.14889,100000
+ranger-10,ranger,10,15,false,Dual wield,Handaxe,15.89757,0.15227,100000
+ranger-10,ranger,10,18,false,Dual wield,Handaxe,12.85232,0.14994,100000
+ranger-10,ranger,10,12,false,Dual wield,Light hammer,16.13301,0.14878,100000
+ranger-10,ranger,10,15,false,Dual wield,Light hammer,13.50701,0.15047,100000
+ranger-10,ranger,10,18,false,Dual wield,Light hammer,10.87585,0.14964,100000
+ranger-10,ranger,10,12,false,Dual wield,Scimitar,18.95328,0.15031,100000
+ranger-10,ranger,10,15,false,Dual wield,Scimitar,15.92113,0.15057,100000
+ranger-10,ranger,10,18,false,Dual wield,Scimitar,12.87179,0.14964,100000
+ranger-10,ranger,10,12,false,Dual wield,Shortsword,18.97604,0.14873,100000
+ranger-10,ranger,10,15,false,Dual wield,Shortsword,15.89224,0.14839,100000
+ranger-10,ranger,10,18,false,Dual wield,Shortsword,12.79244,0.14971,100000
+ranger-10,ranger,10,12,false,Dual wield,Sickle,16.12386,0.14989,100000
+ranger-10,ranger,10,15,false,Dual wield,Sickle,13.50142,0.15107,100000
+ranger-10,ranger,10,18,false,Dual wield,Sickle,10.87603,0.1494,100000
+ranger-10,ranger,10,12,false,Two-handed,Glaive,19.42551,0.09909,100000
+ranger-10,ranger,10,15,false,Two-handed,Glaive,16.32815,0.1007,100000
+ranger-10,ranger,10,18,false,Two-handed,Glaive,13.14499,0.09995,100000
+ranger-10,ranger,10,12,false,Two-handed,Greataxe,21.3656,0.09986,100000
+ranger-10,ranger,10,15,false,Two-handed,Greataxe,17.91137,0.0999,100000
+ranger-10,ranger,10,18,false,Two-handed,Greataxe,14.39131,0.09939,100000
+ranger-10,ranger,10,12,false,Two-handed,Greatclub,17.53959,0.10022,100000
+ranger-10,ranger,10,15,false,Two-handed,Greatclub,14.69616,0.10127,100000
+ranger-10,ranger,10,18,false,Two-handed,Greatclub,11.81985,0.09849,100000
+ranger-10,ranger,10,12,false,Two-handed,Greatsword,22.28019,0.10013,100000
+ranger-10,ranger,10,15,false,Two-handed,Greatsword,18.69761,0.09991,100000
+ranger-10,ranger,10,18,false,Two-handed,Greatsword,15.10964,0.10019,100000
+ranger-10,ranger,10,12,false,Two-handed,Halberd,19.43394,0.09888,100000
+ranger-10,ranger,10,15,false,Two-handed,Halberd,16.30029,0.09973,100000
+ranger-10,ranger,10,18,false,Two-handed,Halberd,13.12251,0.10084,100000
+ranger-10,ranger,10,12,false,Two-handed,Maul,22.31207,0.10007,100000
+ranger-10,ranger,10,15,false,Two-handed,Maul,18.72004,0.09959,100000
+ranger-10,ranger,10,18,false,Two-handed,Maul,15.11861,0.09968,100000
+ranger-10,ranger,10,12,false,Two-handed,Pike,19.41118,0.10023,100000
+ranger-10,ranger,10,15,false,Two-handed,Pike,16.27269,0.09985,100000
+ranger-10,ranger,10,18,false,Two-handed,Pike,13.12915,0.10001,100000
+fighter-10,fighter,10,12,false,Versatile (two hands),Battleaxe,19.44942,0.09857,100000
+fighter-10,fighter,10,15,false,Versatile (two hands),Battleaxe,16.31535,0.10162,100000
+fighter-10,fighter,10,18,false,Versatile (two hands),Battleaxe,13.18528,0.10357,100000
+fighter-10,fighter,10,12,false,Versatile (two hands),Longsword,19.45702,0.10138,100000
+fighter-10,fighter,10,15,false,Versatile (two hands),Longsword,16.34769,0.10015,100000
+fighter-10,fighter,10,18,false,Versatile (two hands),Longsword,13.149,0.09895,100000
+fighter-10,fighter,10,12,false,Versatile (two hands),Quarterstaff,17.52543,0.09871,100000
+fighter-10,fighter,10,15,false,Versatile (two hands),Quarterstaff,14.73973,0.10104,100000
+fighter-10,fighter,10,18,false,Versatile (two hands),Quarterstaff,11.88271,0.10057,100000
+fighter-10,fighter,10,12,false,Versatile (two hands),Spear,17.54056,0.10083,100000
+fighter-10,fighter,10,15,false,Versatile (two hands),Spear,14.6778,0.09918,100000
+fighter-10,fighter,10,18,false,Versatile (two hands),Spear,11.84295,0.09927,100000
+fighter-10,fighter,10,12,false,Versatile (two hands),Trident,17.53019,0.09782,100000
+fighter-10,fighter,10,15,false,Versatile (two hands),Trident,14.71453,0.10055,100000
+fighter-10,fighter,10,18,false,Versatile (two hands),Trident,11.83947,0.10092,100000
+fighter-10,fighter,10,12,false,Versatile (two hands),Warhammer,19.42188,0.10028,100000
+fighter-10,fighter,10,15,false,Versatile (two hands),Warhammer,16.332,0.10073,100000
+fighter-10,fighter,10,18,false,Versatile (two hands),Warhammer,13.18227,0.10065,100000
+fighter-10,fighter,10,12,false,Dual wield,Club,16.12789,0.1518,100000
+fighter-10,fighter,10,15,false,Dual wield,Club,13.49029,0.14891,100000
+fighter-10,fighter,10,18,false,Dual wield,Club,10.88183,0.15076,100000
+fighter-10,fighter,10,12,false,Dual wield,Dagger,16.10316,0.14802,100000
+fighter-10,fighter,10,15,false,Dual wield,Dagger,13.49863,0.15216,100000
+fighter-10,fighter,10,18,false,Dual wield,Dagger,10.86365,0.14912,100000
+fighter-10,fighter,10,12,false,Dual wield,Handaxe,18.97059,0.15055,100000
+fighter-10,fighter,10,15,false,Dual wield,Handaxe,15.9054,0.1489,100000
+fighter-10,fighter,10,18,false,Dual wield,Handaxe,12.84146,0.15164,100000
+fighter-10,fighter,10,12,false,Dual wield,Light hammer,16.11817,0.15043,100000
+fighter-10,fighter,10,15,false,Dual wield,Light hammer,13.49517,0.14843,100000
+fighter-10,fighter,10,18,false,Dual wield,Light hammer,10.8616,0.14867,100000
+fighter-10,fighter,10,12,false,Dual wield,Scimitar,18.97143,0.149,100000
+fighter-10,fighter,10,15,false,Dual wield,Scimitar,15.89775,0.1505,100000
+fighter-10,fighter,10,18,false,Dual wield,Scimitar,12.82684,0.1502,100000
+fighter-10,fighter,10,12,false,Dual wield,Shortsword,18.98889,0.14945,100000
+fighter-10,fighter,10,15,false,Dual wield,Shortsword,15.90741,0.14858,100000
+fighter-10,fighter,10,18,false,Dual wield,Shortsword,12.80004,0.14909,100000
+fighter-10,fighter,10,12,false,Dual wield,Sickle,16.13103,0.15042,100000
+fighter-10,fighter,10,15,false,Dual wield,Sickle,13.5145,0.14908,100000
+fighter-10,fighter,10,18,false,Dual wield,Sickle,10.89831,0.15047,100000
+fighter-10,fighter,10,12,false,Two-handed,Glaive,19.46685,0.0994,100000
+fighter-10,fighter,10,15,false,Two-handed,Glaive,16.28626,0.1003,100000
+fighter-10,fighter,10,18,false,Two-handed,Glaive,13.12911,0.09746,100000
+fighter-10,fighter,10,12,false,Two-handed,Greataxe,21.36196,0.1003,100000
+fighter-10,fighter,10,15,false,Two-handed,Greataxe,17.90195,0.10248,100000
+fighter-10,fighter,10,18,false,Two-handed,Greataxe,14.49158,0.10223,100000
+fighter-10,fighter,10,12,false,Two-handed,Greatclub,17.53251,0.10156,100000
+fighter-10,fighter,10,15,false,Two-handed,Greatclub,14.7126,0.10046,100000
+fighter-10,fighter,10,18,false,Two-handed,Greatclub,11.85399,0.10133,100000
+fighter-10,fighter,10,12,false,Two-handed,Greatsword,22.27222,0.10076,100000
+fighter-10,fighter,10,15,false,Two-handed,Greatsword,18.69439,0.10016,100000
+fighter-10,fighter,10,18,false,Two-handed,Greatsword,15.09061,0.09939,100000
+fighter-10,fighter,10,12,false,Two-handed,Halberd,19.4503,0.09912,100000
+fighter-10,fighter,10,15,false,Two-handed,Halberd,16.27717,0.10074,100000
+fighter-10,fighter,10,18,false,Two-handed,Halberd,13.19373,0.10025,100000
+fighter-10,fighter,10,12,false,Two-handed,Maul,22.31508,0.10003,100000
+fighter-10,fighter,10,15,false,Two-handed,Maul,18.71072,0.09995,100000
+fighter-10,fighter,10,18,false,Two-handed,Maul,15.12647,0.09941,100000
+fighter-10,fighter,10,12,false,Two-handed,Pike,19.45487,0.10036,100000
+fighter-10,fighter,10,15,false,Two-handed,Pike,16.33156,0.10108,100000
+fighter-10,fighter,10,18,false,Two-handed,Pike,13.10487,0.10023,100000
